@@ -39,8 +39,6 @@ const SHELL_ASSETS = [
   './teacher-pages.js',
   './reader.js',
   './sketch.js',
-  './access.js',
-  './membership.js',
   './pwa.js',
   './app.js'
 ];
